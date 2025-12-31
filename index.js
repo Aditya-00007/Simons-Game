@@ -12,6 +12,14 @@ $(document).on("keypress", function () {
         nextseq();
     }
 });
+$(".start").on("click", function () {
+    if (!started) {
+        level = 0;
+        gameptrn = [];
+        started = true;
+        nextseq();
+    }
+});
 
 $(".btn").on("click", function () {
     if (!started) return;
