@@ -82,9 +82,26 @@ footer {
 }
 
 @media screen and (max-width:450px){
+#level-title {
+  font-size: 2.2rem;
+}
+.container {
+  width: 90%;
+}
+
+.btn {
+  margin: 10px;
+  height: 100px;
+  width: 100px;
+  border: 4px solid black;
+}
+.pressed {
+  box-shadow: 0 0 7px white;
+}
+
   .st{
     display: block;
-    height: 12vh;
+    height: 7vh;
     margin: 20px auto;
 }
 }
